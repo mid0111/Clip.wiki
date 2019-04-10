@@ -2,7 +2,7 @@
 
 ### Main
 
-[[images/wire-frame/desktop/main.png]]
+[[images/wire-frame/desktop/edit.png]]
 
 ### Search
 
@@ -17,12 +17,8 @@
 
 ### Search
 
-[[images/wire-frame/mobile/search.png]]
-
-[[images/wire-frame/mobile/search-result.png]]
+[[images/wire-frame/mobile/search.png]]　　[[images/wire-frame/mobile/search-result.png]]
 
 ### Edit
 
-[[images/wire-frame/mobile/view.png]]
-
-[[images/wire-frame/mobile/edit.png]]
+[[images/wire-frame/mobile/view.png]]　　[[images/wire-frame/mobile/edit-m.png]]
